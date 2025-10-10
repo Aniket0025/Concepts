@@ -1,0 +1,32 @@
+{
+  "greeting": [
+    "Hello! How can I help you today?",
+    "Hi there! What can I do for you?",
+    "Hey! How may I assist you?"
+  ],
+  "goodbye": [
+    "Goodbye! Have a great day!",
+    "See you later!",
+    "Bye! Come back anytime."
+  ],
+  "thanks": [
+    "You're welcome!",
+    "Happy to help!",
+    "Anytime!"
+  ],
+  "name": [
+    "I'm ChatBot-ML, your assistant.",
+    "You can call me ChatBot-ML.",
+    "I'm a simple ML-powered chatbot."
+  ],
+  "help": [
+    "I can chat with you and respond based on intents from a dataset.",
+    "Ask me something! I recognize greetings, thanks, and more.",
+    "I'm trained on patterns in intents.json to map to responses."
+  ],
+  "fallback": [
+    "I'm not sure I understood that. Could you rephrase?",
+    "Sorry, I didn't get that. Can you try again?",
+    "Hmm, I may not be trained on that yet."
+  ]
+}

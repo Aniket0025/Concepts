@@ -1,0 +1,81 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi",
+        "Hey",
+        "Hello",
+        "Good morning",
+        "Good evening",
+        "What's up",
+        "hey there",
+        "hiya",
+        "yo",
+        "sup",
+        "hi there"
+      ],
+      "responses": [
+        "Hello! How can I help you today?",
+        "Hi there! What can I do for you?",
+        "Hey! How may I assist you?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "Goodbye", "See you later", "Catch you later"],
+      "responses": [
+        "Goodbye! Have a great day!",
+        "See you later!",
+        "Bye! Come back anytime."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["Thanks", "Thank you", "Much appreciated", "Thanks a lot"],
+      "responses": [
+        "You're welcome!",
+        "Happy to help!",
+        "Anytime!"
+      ]
+    },
+    {
+      "tag": "name",
+      "patterns": [
+        "What is your name?",
+        "What's your name?",
+        "Who are you?",
+        "Tell me your name",
+        "Your name",
+        "May I know your name",
+        "What do I call you",
+        "Who am I chatting with",
+        "Name please",
+        "ur name"
+      ],
+      "responses": [
+        "I'm ChatBot-ML, your assistant.",
+        "You can call me ChatBot-ML.",
+        "I'm a simple ML-powered chatbot."
+      ]
+    },
+    {
+      "tag": "help",
+      "patterns": ["help", "I need help", "can you help me", "what can you do"],
+      "responses": [
+        "I can chat with you and respond based on intents from a dataset.",
+        "Ask me something! I recognize greetings, thanks, and more.",
+        "I'm trained on patterns in intents.json to map to responses."
+      ]
+    },
+    {
+      "tag": "fallback",
+      "patterns": ["gibberish", "unknown question"],
+      "responses": [
+        "I'm not sure I understood that. Could you rephrase?",
+        "Sorry, I didn't get that. Can you try again?",
+        "Hmm, I may not be trained on that yet."
+      ]
+    }
+  ]
+}

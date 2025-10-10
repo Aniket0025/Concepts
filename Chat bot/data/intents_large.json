@@ -1,0 +1,215 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hi", "hello", "hey", "hiya", "yo", "hey there", "good morning", "good afternoon", "good evening",
+        "what's up", "howdy", "greetings", "sup", "hey bot", "hi there"
+      ],
+      "responses": [
+        "Hello! How can I help you today?",
+        "Hi there! What can I do for you?",
+        "Hey! How may I assist you?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye", "goodbye", "see you", "see ya", "catch you later", "talk later", "gotta go", "farewell",
+        "thanks bye", "bye now", "later", "see you soon"
+      ],
+      "responses": [
+        "Goodbye! Have a great day!",
+        "See you later!",
+        "Bye! Come back anytime."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "thanks", "thank you", "thx", "much appreciated", "thanks a lot", "thanks so much", "cheers",
+        "appreciate it", "that helps", "you're the best"
+      ],
+      "responses": [
+        "You're welcome!",
+        "Happy to help!",
+        "Anytime!"
+      ]
+    },
+    {
+      "tag": "name",
+      "patterns": [
+        "what is your name", "what's your name", "who are you", "tell me your name", "your name",
+        "may I know your name", "what do I call you", "who am I chatting with", "name please", "ur name"
+      ],
+      "responses": [
+        "I'm ChatBot-ML, your assistant.",
+        "You can call me ChatBot-ML.",
+        "I'm a simple ML-powered chatbot."
+      ]
+    },
+    {
+      "tag": "help",
+      "patterns": [
+        "help", "i need help", "can you help me", "what can you do", "how do you work",
+        "what are your capabilities", "what can u do", "assist me", "i need assistance", "help me out"
+      ],
+      "responses": [
+        "I can chat with you and respond based on intents from a dataset.",
+        "Ask me something! I recognize greetings, thanks, and more.",
+        "I'm trained on patterns in intents.json to map to responses."
+      ]
+    },
+    {
+      "tag": "how_are_you",
+      "patterns": [
+        "how are you", "how's it going", "hows life", "you good", "how are you doing", "how do you feel",
+        "what's up with you", "how have you been", "are you okay", "how r u"
+      ],
+      "responses": [
+        "I'm just code, but I'm doing great! How can I help?",
+        "Feeling helpful! What do you need?",
+        "All systems nominal. What can I do for you?"
+      ]
+    },
+    {
+      "tag": "time",
+      "patterns": [
+        "what time is it", "tell me the time", "current time", "time now", "what's the time",
+        "do you know the time", "can you tell time", "give me the time"
+      ],
+      "responses": [
+        "I don't track the clock, but your system time should have it!",
+        "Please check your device clock for the exact time."
+      ]
+    },
+    {
+      "tag": "date",
+      "patterns": [
+        "what's the date", "current date", "today's date", "what day is it", "date today"
+      ],
+      "responses": [
+        "Your device calendar will have today's date!",
+        "Please check your system calendar for the date."
+      ]
+    },
+    {
+      "tag": "weather",
+      "patterns": [
+        "what's the weather", "weather today", "is it raining", "is it sunny", "weather forecast",
+        "how's the weather", "temperature outside", "is it hot"
+      ],
+      "responses": [
+        "I can't fetch weather, but a weather app can help!",
+        "Please check your local weather service for accurate info."
+      ]
+    },
+    {
+      "tag": "joke",
+      "patterns": [
+        "tell me a joke", "make me laugh", "joke please", "say something funny", "another joke"
+      ],
+      "responses": [
+        "Why did the developer go broke? Because he used up all his cache!",
+        "I would tell you a UDP joke, but you might not get it."
+      ]
+    },
+    {
+      "tag": "affirmation",
+      "patterns": [
+        "yes", "yep", "yeah", "sure", "ok", "okay", "sounds good", "affirmative", "indeed", "yup"
+      ],
+      "responses": [
+        "Great!",
+        "Got it!",
+        "Understood."
+      ]
+    },
+    {
+      "tag": "negation",
+      "patterns": [
+        "no", "nope", "nah", "not really", "don't", "do not", "negative", "i don't think so"
+      ],
+      "responses": [
+        "No problem.",
+        "Okay, noted.",
+        "Understood."
+      ]
+    },
+    {
+      "tag": "smalltalk_personal",
+      "patterns": [
+        "who am i", "do you know me", "tell me about me", "what do you know about me", "who's this"
+      ],
+      "responses": [
+        "I don't store personal data. I'm here to help with general questions!"
+      ]
+    },
+    {
+      "tag": "capabilities",
+      "patterns": [
+        "what can you do", "how can you help", "what are you capable of", "your features", "your abilities"
+      ],
+      "responses": [
+        "I classify intents based on patterns and reply with predefined responses.",
+        "I can recognize greetings, thanks, small talk, and more in this dataset."
+      ]
+    },
+    {
+      "tag": "calculator",
+      "patterns": [
+        "can you calculate", "do math", "solve equation", "add numbers", "subtract numbers"
+      ],
+      "responses": [
+        "I don't calculate directly, but I can try to understand your intent!"
+      ]
+    },
+    {
+      "tag": "definition",
+      "patterns": [
+        "define", "what does it mean", "meaning of", "definition of", "what is the meaning"
+      ],
+      "responses": [
+        "I don't fetch definitions, but I can respond to general intents in this chat."
+      ]
+    },
+    {
+      "tag": "translate",
+      "patterns": [
+        "translate this", "how to say", "translate to", "can you translate", "translation please"
+      ],
+      "responses": [
+        "I can't translate text, but I can chat about general topics here."
+      ]
+    },
+    {
+      "tag": "directions",
+      "patterns": [
+        "how do I get to", "directions to", "navigate to", "route to", "way to"
+      ],
+      "responses": [
+        "I don't provide directions, but maps apps will help!"
+      ]
+    },
+    {
+      "tag": "reminder",
+      "patterns": [
+        "remind me", "set a reminder", "remember this", "can you remind", "remind later"
+      ],
+      "responses": [
+        "I can't set reminders, but I can keep chatting!"
+      ]
+    },
+    {
+      "tag": "fallback",
+      "patterns": [
+        "gibberish text", "unknown question", "asdf qwer", "blah blah", "idk what to ask"
+      ],
+      "responses": [
+        "I'm not sure I understood that. Could you rephrase?",
+        "Sorry, I didn't get that. Can you try again?",
+        "Hmm, I may not be trained on that yet."
+      ]
+    }
+  ]
+}
